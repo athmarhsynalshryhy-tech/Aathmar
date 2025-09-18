@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    flex-direction: column;
+
+}
+.h1{
+    color: #333;
+    margin-bottom: 20px;
+
+}
+.social-icons{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+
+}
+.social-icons li a{
+    font-size: 3rem;
+    color: #333;
+    transition: color 0.3s ease;
+
+}
+.social-icons li a:hover{
+    color: #007bff
+}
+.faceboob a :hover{ color: #3b5998;}
+.instagram a :hover{color: #c13584;}
+.twitter a :hover{ color: #1da1f2;}
+.gethub a :hover{color: #333;}

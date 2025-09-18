@@ -1,0 +1,69 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/products.css">
+    <title>Document</title>
+ </head>
+ <body>
+    <header>
+        <h1>منتجاتنا</h1>
+        <p>إكتشفي مجموعتنا الواسعة من المنتجات</p>
+    </header>
+    
+    
+     <main class="container">
+        <section class="products list">
+            <h2>مجموعة المكياج المتاكملة</h2>
+            <div class="product-grid">
+                   <div class="product-item">
+                    <h3>أحمر شفاة سائل</h3>
+                    <img src="../images/lipe.jpg" alt="أحمر شفاة سائل">
+                    <p>أحمر شفاة سائل بتركيبة خفيفة وثبات يدوم طويلا  متوفر بالوان عصرية</p>
+                    <span class="price">ريال500 </span>
+                    <button>أضف الي السلة</button>
+                      </div>
+                        <div class="product-item" >
+                        <h3>باليت ظلال العيون</h3>
+                        <img src="../images/lovepik-make.jpg" alt="باليت ظلال العيون ">
+                        <p>متعدد الالوان يناسب إ طلالات النهار والمساء</p>
+
+                        <span class="price">1500 ريال</span>
+                        <button>أضف الى السلة</button>
+                        </div>
+
+            <div class="product-item">
+                <h3>مسكارا مكثفة</h3>
+             <img src="../images/11-1.jpg" width="500" height="500" alt="مسكارا مكثفة ">
+               <p> مسكارا تمنح رموشك حجما وكثافة إستثنائية دون تكتل </</p>
+               
+                
+                        <span class="price">1500 ريال</span>
+                        <button>أضف الى السلة</button>
+            </div>
+
+            
+
+            <div class="product-item">
+                <h3>هايلايتر مضي </h3>
+             <img src="../images/31coZnSE1DL.jpg" alt="هايلايتر مضي">
+               <p> هايلايتر يمنح بشرتك إشراقة طبعية ولمسة نهائيةلامعة</</p>
+               
+                
+                        <span class="price">1500 ريال</span>
+                        <button>أضف الى السلة</button>
+
+            </div>
+            </div> 
+        </section>
+        </main>
+        <footer class="footer">
+            
+            <p>&copy; 2025 موقع مكياج . جميع الحقوق محفوظة </p>
+        </footer>
+
+                       
+                        
+ </body>
+ </htm

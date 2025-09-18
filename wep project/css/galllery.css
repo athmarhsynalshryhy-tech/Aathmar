@@ -1,0 +1,76 @@
+body{
+    
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+    color: #4a235a;
+    margin: 0;
+    line-height: 1.6;
+    direction: rtl;
+
+}
+.main-header{
+    background-color: #d81b60;
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+
+}
+.content-wrapper{
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem ;
+    display: flex;
+    gap: 2rem;
+    grid-template-columns:1fr ;
+
+}
+@media(min-width:768px){
+    .content-wrapper{
+        grid-template-columns: 2fr 1fr;
+    }
+}
+.video-lessons, .products-section{
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0,1);
+
+}
+.video-lessons h2,.products-section h2{
+    color: #ad1457;
+    border-bottom: 2px solid #ad1457;
+    padding-bottom: 0.5rem;
+}
+.lessone-item{
+    margin-bottom: 2rem;
+
+}
+.lessone-item video{
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 1rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0,1);
+}
+.products-itme{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 1rem;
+
+}
+.products-image{
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px  5px rgba(0,0,0,0,1);
+
+}
+.main-footer{
+    background-color: #5d4037;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+
+}
